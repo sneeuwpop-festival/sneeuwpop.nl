@@ -1,22 +1,28 @@
-- name: Val Tvoar
-  start: 13 30
+- name: Plackband
+  start: 13 00
   end: 14 00
-- name: Dr. Teringherrie
+- name: Dreamscape Architect
   start: 14 25
   end: 14 55
-- name: FD Bluesband
+- name: Timeofyourlife
   start: 15 20
   end: 15 50
-- name: Gemstone
+- name: After Eight
   start: 16 15
   end: 16 45
-- name: Interstate 
+- name: Funky Fingers
+  start: 16 45
+  end: 17 10
+- name: Möder
   start: 17 10
   end: 17 40
-- name: Electric Rhino
+- name: Funky Fingers
+  start: 17 40
+  end: 18 05
+- name: 80s Alive
   start: 18 05
   end: 18 35
-- name: The Royal Spuds
+- name: De Bus
   start: 19 00
   end: 19 30
   uri: 
