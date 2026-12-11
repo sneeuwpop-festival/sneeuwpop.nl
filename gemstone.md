@@ -1,3 +1,0 @@
----
-layout: band
-title: Gemstone
