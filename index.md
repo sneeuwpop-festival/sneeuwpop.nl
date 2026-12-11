@@ -3,7 +3,7 @@ layout: default
 
 ---
 
-{% include programmakomt.html %}
+{% include programma.html %}
 
 ---
 
