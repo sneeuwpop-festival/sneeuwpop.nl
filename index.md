@@ -7,6 +7,10 @@ layout: default
 
 ---
 
+{% include programma.html %}
+
+---
+
 {% include intro.html %}
 
 ---
