@@ -5,31 +5,32 @@
 - name: Dreamscape Architect
   start: 14 25
   end: 14 55
+  uri: dreamscape-architect
 - name: Timeofyourlife
   start: 15 20
   end: 15 50
-  uri: timeofyourlife.md
+  uri: timeofyourlife
 - name: After Eight
   start: 16 15
   end: 16 45
-  uri: after-eight.md
+  uri: after-eight
 - name: Funky Fingers
   start: 16 45
   end: 17 10
-  uri: funky fingers.md
+  uri: funky-fingers
 - name: Möder
   start: 17 10
   end: 17 40
-  uri: möder.md
+  uri: möder
 - name: Funky Fingers
   start: 17 40
   end: 18 05
-  uri: funky-fingers.md
+  uri: funky-fingers
 - name: 80s Alive!
   start: 18 05
   end: 18 35
-  uri: 80s-alive.md
+  uri: 80s-alive
 - name: De Bus
   start: 19 00
   end: 19 30
-  uri: de-bus.md
+  uri: de-bus
