@@ -1,7 +1,7 @@
 ---
 layout: band
 title: 19:00 · De Bus
-Ska
+genre: Ska
 
 ---
 
