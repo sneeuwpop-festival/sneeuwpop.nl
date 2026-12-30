@@ -114,3 +114,7 @@
   img:
     - src: jongerius.svg
       type: image/svg
+- link: https://www.jgscoaching.com/
+  img:
+    - src: jgs_coaching.png
+      type: image/png
